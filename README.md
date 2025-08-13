@@ -13,7 +13,7 @@ Before writing code, explore how the files are organized:
 - **`models/`** – Contains data blueprints, like the `Book` struct.
 - **`utils/`** – Holds the main logic. Most of your work will be in `LibraryUtils.cpp`.
 - **`main.cpp`** – Runs the program, shows menus, and calls your functions.
-- **`main.bat`** – Double-click to compile and run the project easily.
+- **`main.bat`** – Double-click to compile and run the project easily. or using command line `./main.bat`
 
 ---
 
